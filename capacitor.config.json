@@ -1,0 +1,8 @@
+{
+  "appId": "com.voidnova.storybook",
+  "appName": "Void & Nova",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

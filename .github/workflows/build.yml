@@ -28,7 +28,8 @@ jobs:
         run: |
           npm install
           npx cap sync android
-
+          node_modules/@capacitor/android/capacitor/build.gradle
+          
       - name: Build Debug APK
         run: |
           cd android

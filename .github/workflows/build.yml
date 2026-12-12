@@ -28,7 +28,7 @@ jobs:
         run: |
           npm install
           npx cap sync android
-          node_modules/@capacitor/android/capacitor/build.gradle
+          sed -i 's/proguard-android.txt/proguard-android-optimize.txt/g' node_modules/@capacitor/android/capacitor/build.gradle/build.gradle
           
       - name: Build Debug APK
         run: |
